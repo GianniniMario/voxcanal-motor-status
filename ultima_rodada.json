@@ -3,8 +3,8 @@
  "geral": "verde",
  "achados": 190,
  "erros_dosp": 0,
- "boletim": "BOLETIM_estadual_2026-11-28_1314.md",
- "ultimo_motor": "estadual",
+ "boletim": "BOLETIM_federal_2026-11-28_1314.md",
+ "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
    "quando": "2026-11-28T13:14-03:00",
@@ -27,7 +27,7 @@
    "achados": 0
   },
   "federal": {
-   "quando": "2026-11-28T13:09-03:00",
+   "quando": "2026-11-28T13:14-03:00",
    "geral": "verde",
    "achados": 0
   },
