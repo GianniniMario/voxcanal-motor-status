@@ -1,15 +1,15 @@
 {
- "quando": "2026-11-30T20:17-03:00",
- "geral": "vermelho",
- "achados": 54,
+ "quando": "2026-11-30T20:21-03:00",
+ "geral": "amarelo",
+ "achados": 62,
  "erros_dosp": 0,
- "boletim": "",
+ "boletim": "BOLETIM_autarquias_2026-11-30_2021.md",
  "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-11-30T20:17-03:00",
-   "geral": "vermelho",
-   "achados": 0
+   "quando": "2026-11-30T20:21-03:00",
+   "geral": "verde",
+   "achados": 8
   },
   "capital": {
    "quando": "2026-11-30T19:50-03:00",
