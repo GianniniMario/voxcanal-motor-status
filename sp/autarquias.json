@@ -1,10 +1,1 @@
-{
- "grupo": "autarquias",
- "titulo": "Notícias de Autarquias do Estado de São Paulo",
- "quando": "2026-11-30T20:15-03:00",
- "geral": "verde",
- "motivo": "todas as fontes lidas",
- "achados": 8,
- "segundos": 17,
- "boletim": "BOLETIM_autarquias_2026-11-30_2015.md"
-}
+{"grupo": "autarquias", "quando": "2026-11-30T20:17-03:00", "geral": "vermelho", "achados": 0, "boletim": "", "motivo": "rodada falhou antes de gerar o boletim"}
