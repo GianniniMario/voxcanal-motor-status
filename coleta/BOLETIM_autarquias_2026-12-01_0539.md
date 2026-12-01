@@ -1,0 +1,30 @@
+# Notícias de Autarquias do Estado de São Paulo
+
+Rodada de 01/12/2026 05:39 (Brasília) | desde 2026-11-30 | 39 s | espera por resposta: 15 s | estado: **verde** (todas as fontes lidas)
+
+| Fonte | Achados | Tempo (s) | Situação |
+|---|---|---|---|
+| DOE-SP | 24 | 39 | lida (3434 publicações, 94 pré-selecionadas) |
+
+**Total: 18 achados.**
+
+## Achados mais pontuados
+
+- **autarquias** (6 pts, -): EDITAL DE CONVOCAÇÃO DE 27 DE NOVEMBRO DE 2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-de-convocacao-de-27-de-novembro-de-2026-20261127134322562316945)
+- **autarquias** (4 pts, -): EDITAL Nº 05/2026 - RESULTADO DEFINITIVO DAS PROVAS OBJETIVAS E DISCURSIVAS E DE CONVOCAÇÃO PARA A COMISSÃO DE HETEROIDENTIFICAÇÃO [link](https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/edital-n-05-2026-resultado-definitivo-das-provas-objetivas-e-discursivas-e-de-convocacao-para-a-comissao-de-heteroidentificacao-2026112713311462318132)
+- **autarquias** (4 pts, -): EDITAL RH 311/2026 - CONVOCAÇÃO PARA CONTRATAÇÃO [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-rh-311-2026-convocacao-para-contratacao-2026112713421311662319086)
+- **autarquias** (3 pts, -): EDITAL DIVERSOS Nº 15.01, DE 30 DE NOVEMBRO DE 2026 [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-diversos-n-1501-de-30-de-novembro-de-2026-2026113013141762322842)
+- **autarquias** (3 pts, beneficio): EDITAL RH 181/2026 - RESULTADO DA PROVA PRÁTICA E DIVULGAÇÃO DOS PARÂMETROS DOS CÁLCULOS DA PONTUAÇÃO DIFERENCIADA PPI (MCA, MCPPI e PD) [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-rh-181-2026-resultado-da-prova-pratica-e-divulgacao-dos-parametros-dos-calculos-da-pontuacao-diferenciada-ppi-mca-mcppi-e-pd-2026112713421311662317255)
+- **autarquias** (3 pts, beneficio): Edital RH 185/2026 - RESULTADO DA PROVA PRÁTICA E DIVULGAÇÃO DOS PARÂMETROS DOS CÁLCULOS DA PONTUAÇÃO DIFERENCIADA PPI (MCA, MCPPI e PD) [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/edital-rh-185-2026-resultado-da-prova-pratica-e-divulgacao-dos-parametros-dos-calculos-da-pontuacao-diferenciada-ppi-mca-mcppi-e-pd-2026112713421311662317547)
+- **autarquias** (3 pts, beneficio): COMUNICADO DE DIVULGAÇÃO DOS CANDIDATOS(AS) HABILITADOS(AS) A REALIZAR A PROVA DE ARGUIÇÃO DE MEMORIAL – EDITAL DE ABERTURA RH 014/2026 [link](https://doe.sp.gov.br/executivo/universidade-de-sao-paulo/comunicado-de-divulgacao-dos-candidatosas-habilitadosas-a-realizar-a-prova-de-arguicao-de-memorial-edital-de-abertura-rh-014-2026-2026112713421311662317117)
+- **autarquias** (3 pts, -): EDITAL Nº 17-P-18957/2026, DE 27 DE NOVEMBRO DE 2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-17-p-18957-2026-de-27-de-novembro-de-2026-20261127134322762317059)
+- **autarquias** (3 pts, -): EDITAL Nº 19-P-14361/2026, DE 27 DE NOVEMBRO DE 2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-19-p-14361-2026-de-27-de-novembro-de-2026-20261127134322762317226)
+- **autarquias** (3 pts, -): EDITAL Nº 141 - CONVOCAÇÃO DE AGENTE TÉCNICO E ADMINISTRATIVO (AUXILIAR ADMINISTRATIVO) [link](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/edital-n-141-convocacao-de-agente-tecnico-e-administrativo-auxiliar-administrativo-2026113013141762322967)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 055/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-055-2026-202611301343225162320383)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 060/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-060-2026-202611301343225162320425)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 072/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-072-2026-202611301343225162320439)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 054/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-054-2026-202611301343225162320376)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 053/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-053-2026-202611301343225162320375)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 052/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-052-2026-202611301343225162320363)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 056/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-056-2026-202611301343225162320393)
+- **autarquias** (3 pts, -): RESULTADO DAS ANÁLISES DOS RECURSOS INTERPOSTOS RELATIVOS À CLASSIFICAÇÃO PRÉVIA - EDITAL Nº 069/2026 [link](https://doe.sp.gov.br/executivo/universidade-estadual-de-campinas/resultado-das-analises-dos-recursos-interpostos-relativos-a-classificacao-previa-edital-n-069-2026-202611301343225162320453)
