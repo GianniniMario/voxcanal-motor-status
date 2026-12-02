@@ -1,10 +1,10 @@
 {
  "grupo": "federal",
  "titulo": "Notícias Federais dentro do Estado de São Paulo",
- "quando": "2026-12-01T16:49-03:00",
+ "quando": "2026-12-02T05:05-03:00",
  "geral": "verde",
  "motivo": "todas as fontes lidas",
- "achados": 5,
+ "achados": 3,
  "segundos": 3,
- "boletim": "BOLETIM_federal_2026-12-01_1649.md"
+ "boletim": "BOLETIM_federal_2026-12-02_0505.md"
 }
