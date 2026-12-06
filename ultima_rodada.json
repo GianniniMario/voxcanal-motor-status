@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-05T23:36-03:00",
+ "quando": "2026-12-05T23:44-03:00",
  "geral": "verde",
  "achados": 6,
  "erros_dosp": 0,
- "boletim": "BOLETIM_capital_2026-12-05_2336.md",
- "ultimo_motor": "capital",
+ "boletim": "BOLETIM_cidades_2026-12-05_2344.md",
+ "ultimo_motor": "cidades",
  "motores": {
   "autarquias": {
    "quando": "2026-12-05T17:12-03:00",
@@ -17,7 +17,7 @@
    "achados": 0
   },
   "cidades": {
-   "quando": "2026-12-05T16:54-03:00",
+   "quando": "2026-12-05T23:44-03:00",
    "geral": "verde",
    "achados": 0
   },
