@@ -3,8 +3,8 @@
  "geral": "verde",
  "achados": 170,
  "erros_dosp": 0,
- "boletim": "BOLETIM_autarquias_2026-12-09_1648.md",
- "ultimo_motor": "autarquias",
+ "boletim": "BOLETIM_cidades_2026-12-09_1648.md",
+ "ultimo_motor": "cidades",
  "motores": {
   "autarquias": {
    "quando": "2026-12-09T16:48-03:00",
@@ -17,7 +17,7 @@
    "achados": 0
   },
   "cidades": {
-   "quando": "2026-12-09T09:38-03:00",
+   "quando": "2026-12-09T16:48-03:00",
    "geral": "verde",
    "achados": 0
   },
