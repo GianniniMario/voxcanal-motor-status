@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-12T23:05-03:00",
+ "quando": "2026-12-14T05:37-03:00",
  "geral": "amarelo",
  "achados": 0,
  "erros_dosp": 0,
- "boletim": "BOLETIM_federal_2026-12-12_2305.md",
+ "boletim": "BOLETIM_federal_2026-12-14_0537.md",
  "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
@@ -27,7 +27,7 @@
    "achados": 0
   },
   "federal": {
-   "quando": "2026-12-12T23:05-03:00",
+   "quando": "2026-12-14T05:37-03:00",
    "geral": "verde",
    "achados": 0
   },
