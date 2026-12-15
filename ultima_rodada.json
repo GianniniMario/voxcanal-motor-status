@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-15T05:38-03:00",
+ "quando": "2026-12-15T16:48-03:00",
  "geral": "amarelo",
  "achados": 236,
  "erros_dosp": 0,
- "boletim": "BOLETIM_estadual_2026-12-15_0538.md",
+ "boletim": "BOLETIM_estadual_2026-12-15_1648.md",
  "ultimo_motor": "estadual",
  "motores": {
   "autarquias": {
@@ -22,7 +22,7 @@
    "achados": 3
   },
   "estadual": {
-   "quando": "2026-12-15T05:38-03:00",
+   "quando": "2026-12-15T16:48-03:00",
    "geral": "verde",
    "achados": 7
   },
