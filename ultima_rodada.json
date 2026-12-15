@@ -1,15 +1,15 @@
 {
  "quando": "2026-12-15T16:48-03:00",
  "geral": "amarelo",
- "achados": 233,
+ "achados": 223,
  "erros_dosp": 0,
- "boletim": "BOLETIM_capital_2026-12-15_1648.md",
- "ultimo_motor": "capital",
+ "boletim": "BOLETIM_autarquias_2026-12-15_1648.md",
+ "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-12-15T04:29-03:00",
+   "quando": "2026-12-15T16:48-03:00",
    "geral": "verde",
-   "achados": 21
+   "achados": 11
   },
   "capital": {
    "quando": "2026-12-15T16:48-03:00",
