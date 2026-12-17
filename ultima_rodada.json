@@ -3,8 +3,8 @@
  "geral": "amarelo",
  "achados": 277,
  "erros_dosp": 0,
- "boletim": "BOLETIM_autarquias_2026-12-17_1648.md",
- "ultimo_motor": "autarquias",
+ "boletim": "BOLETIM_federal_2026-12-17_1648.md",
+ "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
    "quando": "2026-12-17T16:48-03:00",
@@ -27,7 +27,7 @@
    "achados": 5
   },
   "federal": {
-   "quando": "2026-12-17T13:42-03:00",
+   "quando": "2026-12-17T16:48-03:00",
    "geral": "verde",
    "achados": 0
   },
