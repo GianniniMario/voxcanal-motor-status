@@ -1,15 +1,15 @@
 {
- "quando": "2026-12-18T12:58-03:00",
+ "quando": "2026-12-18T13:08-03:00",
  "geral": "amarelo",
- "achados": 271,
+ "achados": 264,
  "erros_dosp": 0,
- "boletim": "BOLETIM_estadual_2026-12-18_1258.md",
- "ultimo_motor": "estadual",
+ "boletim": "BOLETIM_autarquias_2026-12-18_1308.md",
+ "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-12-18T05:39-03:00",
+   "quando": "2026-12-18T13:08-03:00",
    "geral": "verde",
-   "achados": 20
+   "achados": 13
   },
   "capital": {
    "quando": "2026-12-18T12:54-03:00",
