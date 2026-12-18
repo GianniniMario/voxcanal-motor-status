@@ -3,11 +3,11 @@
  "geral": "amarelo",
  "achados": 94,
  "erros_dosp": 0,
- "boletim": "BOLETIM_estadual_2026-12-18_1648.md",
- "ultimo_motor": "estadual",
+ "boletim": "BOLETIM_autarquias_2026-12-18_1648.md",
+ "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-12-18T13:08-03:00",
+   "quando": "2026-12-18T16:48-03:00",
    "geral": "verde",
    "achados": 13
   },
