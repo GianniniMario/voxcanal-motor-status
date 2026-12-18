@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-18T18:59-03:00",
+ "quando": "2026-12-18T19:11-03:00",
  "geral": "amarelo",
  "achados": 301,
  "erros_dosp": 0,
- "boletim": "BOLETIM_municipios_2026-12-18_1859.md",
- "ultimo_motor": "municipios",
+ "boletim": "BOLETIM_federal_2026-12-18_1911.md",
+ "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
    "quando": "2026-12-18T16:48-03:00",
@@ -27,7 +27,7 @@
    "achados": 5
   },
   "federal": {
-   "quando": "2026-12-18T16:48-03:00",
+   "quando": "2026-12-18T19:11-03:00",
    "geral": "verde",
    "achados": 0
   },
