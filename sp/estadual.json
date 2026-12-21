@@ -1,10 +1,10 @@
 {
  "grupo": "estadual",
  "titulo": "Notícias Estaduais - Estado de São Paulo",
- "quando": "2026-12-19T21:10-03:00",
+ "quando": "2026-12-21T16:32-03:00",
  "geral": "verde",
  "motivo": "todas as fontes lidas",
- "achados": 1,
- "segundos": 6,
- "boletim": "BOLETIM_estadual_2026-12-19_2110.md"
+ "achados": 7,
+ "segundos": 13,
+ "boletim": "BOLETIM_estadual_2026-12-21_1632.md"
 }
