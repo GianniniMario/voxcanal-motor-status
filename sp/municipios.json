@@ -1,10 +1,1 @@
-{
- "grupo": "municipios",
- "titulo": "Notícias dos demais Municípios do Estado de São Paulo",
- "quando": "2026-12-21T16:50-03:00",
- "geral": "amarelo",
- "motivo": "rodada parcial",
- "achados": 121,
- "segundos": 187,
- "boletim": "BOLETIM_municipios_2026-12-21_1650.md"
-}
+{"grupo": "municipios", "quando": "2026-12-21T16:54-03:00", "geral": "vermelho", "achados": 0, "boletim": "", "motivo": "rodada falhou antes de gerar o boletim"}
