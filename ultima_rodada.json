@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-21T16:47-03:00",
+ "quando": "2026-12-21T16:50-03:00",
  "geral": "amarelo",
- "achados": 39,
+ "achados": 137,
  "erros_dosp": 0,
- "boletim": "BOLETIM_federal_2026-12-21_1647.md",
- "ultimo_motor": "federal",
+ "boletim": "BOLETIM_municipios_2026-12-21_1650.md",
+ "ultimo_motor": "municipios",
  "motores": {
   "autarquias": {
    "quando": "2026-12-21T16:44-03:00",
@@ -32,9 +32,9 @@
    "achados": 1
   },
   "municipios": {
-   "quando": "2026-12-21T09:40-03:00",
+   "quando": "2026-12-21T16:50-03:00",
    "geral": "amarelo",
-   "achados": 23
+   "achados": 121
   }
  },
  "obs": "Desde 21/11/2026: seis motores de SP (capital, cidades, estadual, autarquias, municipios, federal)."
