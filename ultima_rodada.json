@@ -3,11 +3,11 @@
  "geral": "amarelo",
  "achados": 333,
  "erros_dosp": 0,
- "boletim": "BOLETIM_cidades_2026-12-22_1648.md",
- "ultimo_motor": "cidades",
+ "boletim": "BOLETIM_autarquias_2026-12-22_1648.md",
+ "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-12-22T14:28-03:00",
+   "quando": "2026-12-22T16:48-03:00",
    "geral": "verde",
    "achados": 6
   },
