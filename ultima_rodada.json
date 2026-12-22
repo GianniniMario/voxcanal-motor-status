@@ -3,8 +3,8 @@
  "geral": "amarelo",
  "achados": 337,
  "erros_dosp": 0,
- "boletim": "BOLETIM_capital_2026-12-22_1648.md",
- "ultimo_motor": "capital",
+ "boletim": "BOLETIM_estadual_2026-12-22_1648.md",
+ "ultimo_motor": "estadual",
  "motores": {
   "autarquias": {
    "quando": "2026-12-22T14:28-03:00",
@@ -22,7 +22,7 @@
    "achados": 4
   },
   "estadual": {
-   "quando": "2026-12-22T14:17-03:00",
+   "quando": "2026-12-22T16:48-03:00",
    "geral": "verde",
    "achados": 2
   },
