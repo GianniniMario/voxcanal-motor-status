@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-23T14:16-03:00",
+ "quando": "2026-12-23T14:26-03:00",
  "geral": "amarelo",
- "achados": 105,
+ "achados": 104,
  "erros_dosp": 0,
- "boletim": "BOLETIM_municipios_2026-12-23_1416.md",
- "ultimo_motor": "municipios",
+ "boletim": "BOLETIM_federal_2026-12-23_1426.md",
+ "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
    "quando": "2026-12-23T14:09-03:00",
@@ -27,9 +27,9 @@
    "achados": 2
   },
   "federal": {
-   "quando": "2026-12-22T20:18-03:00",
+   "quando": "2026-12-23T14:26-03:00",
    "geral": "verde",
-   "achados": 2
+   "achados": 1
   },
   "municipios": {
    "quando": "2026-12-23T14:16-03:00",
