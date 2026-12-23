@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-23T16:48-03:00",
+ "quando": "2026-12-23T16:49-03:00",
  "geral": "amarelo",
  "achados": 96,
  "erros_dosp": 0,
- "boletim": "BOLETIM_capital_2026-12-23_1648.md",
- "ultimo_motor": "capital",
+ "boletim": "BOLETIM_federal_2026-12-23_1649.md",
+ "ultimo_motor": "federal",
  "motores": {
   "autarquias": {
    "quando": "2026-12-23T16:48-03:00",
@@ -27,7 +27,7 @@
    "achados": 0
   },
   "federal": {
-   "quando": "2026-12-23T14:26-03:00",
+   "quando": "2026-12-23T16:49-03:00",
    "geral": "verde",
    "achados": 1
   },
