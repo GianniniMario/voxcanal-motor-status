@@ -1,10 +1,10 @@
 {
  "grupo": "cidades",
  "titulo": "Notícias de Municípios - Campinas, Ribeirão Preto e Sorocaba",
- "quando": "2026-12-23T16:50-03:00",
+ "quando": "2026-12-23T22:55-03:00",
  "geral": "verde",
  "motivo": "todas as fontes lidas",
- "achados": 0,
- "segundos": 175,
- "boletim": "BOLETIM_cidades_2026-12-23_1650.md"
+ "achados": 1,
+ "segundos": 144,
+ "boletim": "BOLETIM_cidades_2026-12-23_2255.md"
 }
