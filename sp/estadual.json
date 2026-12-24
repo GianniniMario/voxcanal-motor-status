@@ -1,10 +1,10 @@
 {
  "grupo": "estadual",
  "titulo": "Notícias Estaduais - Estado de São Paulo",
- "quando": "2026-12-24T13:52-03:00",
- "geral": "verde",
- "motivo": "todas as fontes lidas",
+ "quando": "2026-12-24T16:48-03:00",
+ "geral": "amarelo",
+ "motivo": "DOE-SP não trouxe nenhuma publicação em dia útil",
  "achados": 0,
- "segundos": 11,
- "boletim": "BOLETIM_estadual_2026-12-24_1352.md"
+ "segundos": 5,
+ "boletim": "BOLETIM_estadual_2026-12-24_1648.md"
 }
