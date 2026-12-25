@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-24T22:46-03:00",
+ "quando": "2026-12-24T22:56-03:00",
  "geral": "amarelo",
  "achados": 10,
  "erros_dosp": 0,
- "boletim": "BOLETIM_cidades_2026-12-24_2246.md",
- "ultimo_motor": "cidades",
+ "boletim": "BOLETIM_estadual_2026-12-24_2256.md",
+ "ultimo_motor": "estadual",
  "motores": {
   "autarquias": {
    "quando": "2026-12-24T16:48-03:00",
@@ -22,7 +22,7 @@
    "achados": 0
   },
   "estadual": {
-   "quando": "2026-12-24T16:48-03:00",
+   "quando": "2026-12-24T22:56-03:00",
    "geral": "amarelo",
    "achados": 0
   },
