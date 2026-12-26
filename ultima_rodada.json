@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-26T16:52-03:00",
+ "quando": "2026-12-26T18:46-03:00",
  "geral": "amarelo",
  "achados": 0,
  "erros_dosp": 0,
- "boletim": "BOLETIM_municipios_2026-12-26_1652.md",
+ "boletim": "BOLETIM_municipios_2026-12-26_1846.md",
  "ultimo_motor": "municipios",
  "motores": {
   "autarquias": {
@@ -32,7 +32,7 @@
    "achados": 0
   },
   "municipios": {
-   "quando": "2026-12-26T16:52-03:00",
+   "quando": "2026-12-26T18:46-03:00",
    "geral": "amarelo",
    "achados": 0
   }
