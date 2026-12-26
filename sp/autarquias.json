@@ -1,10 +1,10 @@
 {
  "grupo": "autarquias",
  "titulo": "Notícias de Autarquias do Estado de São Paulo",
- "quando": "2026-12-25T23:09-03:00",
- "geral": "amarelo",
- "motivo": "DOE-SP não trouxe nenhuma publicação em dia útil",
+ "quando": "2026-12-26T13:09-03:00",
+ "geral": "verde",
+ "motivo": "todas as fontes lidas",
  "achados": 0,
- "segundos": 5,
- "boletim": "BOLETIM_autarquias_2026-12-25_2309.md"
+ "segundos": 4,
+ "boletim": "BOLETIM_autarquias_2026-12-26_1309.md"
 }
