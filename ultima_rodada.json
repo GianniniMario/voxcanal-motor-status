@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-29T00:56-03:00",
+ "quando": "2026-12-29T00:59-03:00",
  "geral": "amarelo",
- "achados": 9,
+ "achados": 13,
  "erros_dosp": 0,
- "boletim": "BOLETIM_capital_2026-12-29_0056.md",
- "ultimo_motor": "capital",
+ "boletim": "BOLETIM_cidades_2026-12-29_0059.md",
+ "ultimo_motor": "cidades",
  "motores": {
   "autarquias": {
    "quando": "2026-12-28T17:42-03:00",
@@ -17,9 +17,9 @@
    "achados": 0
   },
   "cidades": {
-   "quando": "2026-12-28T17:19-03:00",
+   "quando": "2026-12-29T00:59-03:00",
    "geral": "verde",
-   "achados": 7
+   "achados": 11
   },
   "estadual": {
    "quando": "2026-12-28T17:24-03:00",
