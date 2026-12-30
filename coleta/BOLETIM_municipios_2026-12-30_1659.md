@@ -1,0 +1,16 @@
+# Notícias dos demais Municípios do Estado de São Paulo
+
+Rodada de 30/12/2026 16:59 (Brasília) | desde 2026-12-30 | 107 s | espera por resposta: 15 s | estado: **amarelo** (rodada parcial)
+
+| Fonte | Achados | Tempo (s) | Situação |
+|---|---|---|---|
+| DOSP | 0 | 5 | 3 falhas seguidas (HTTP Error 410: Gone) |
+| Diários próprios | 0 | 5 | sem resposta ou sem novidade |
+| Querido Diário | 0 | 96 | 3 falhas seguidas (The read operation timed out) |
+
+**Fontes fora do ar nesta rodada:** DOSP: 3 falhas seguidas (HTTP Error 410: Gone); Querido Diário: 3 falhas seguidas (The read operation timed out)
+
+**Total: 0 achados.**
+
+## Achados mais pontuados
+
