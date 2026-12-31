@@ -1,10 +1,10 @@
 {
  "grupo": "municipios",
  "titulo": "Notícias dos demais Municípios do Estado de São Paulo",
- "quando": "2026-12-31T16:49-03:00",
+ "quando": "2026-12-31T20:34-03:00",
  "geral": "amarelo",
  "motivo": "rodada parcial",
  "achados": 0,
- "segundos": 50,
- "boletim": "BOLETIM_municipios_2026-12-31_1649.md"
+ "segundos": 269,
+ "boletim": "BOLETIM_municipios_2026-12-31_2034.md"
 }
