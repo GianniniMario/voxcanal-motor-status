@@ -1,13 +1,13 @@
 {
- "quando": "2026-12-31T23:14-03:00",
+ "quando": "2026-12-31T23:34-03:00",
  "geral": "amarelo",
  "achados": 0,
  "erros_dosp": 0,
- "boletim": "BOLETIM_estadual_2026-12-31_2314.md",
- "ultimo_motor": "estadual",
+ "boletim": "BOLETIM_autarquias_2026-12-31_2334.md",
+ "ultimo_motor": "autarquias",
  "motores": {
   "autarquias": {
-   "quando": "2026-12-31T16:48-03:00",
+   "quando": "2026-12-31T23:34-03:00",
    "geral": "amarelo",
    "achados": 0
   },
