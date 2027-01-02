@@ -1,10 +1,10 @@
 {
  "grupo": "capital",
  "titulo": "Notícias Municipais - Município de São Paulo (Capital)",
- "quando": "2027-01-01T14:40-03:00",
+ "quando": "2027-01-01T23:09-03:00",
  "geral": "verde",
  "motivo": "todas as fontes lidas",
  "achados": 0,
- "segundos": 70,
- "boletim": "BOLETIM_capital_2027-01-01_1440.md"
+ "segundos": 63,
+ "boletim": "BOLETIM_capital_2027-01-01_2309.md"
 }
