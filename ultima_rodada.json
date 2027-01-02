@@ -3,8 +3,8 @@
  "geral": "amarelo",
  "achados": 0,
  "erros_dosp": 0,
- "boletim": "BOLETIM_cidades_2027-01-02_0458.md",
- "ultimo_motor": "cidades",
+ "boletim": "BOLETIM_estadual_2027-01-02_0458.md",
+ "ultimo_motor": "estadual",
  "motores": {
   "autarquias": {
    "quando": "2027-01-01T23:32-03:00",
@@ -22,8 +22,8 @@
    "achados": 0
   },
   "estadual": {
-   "quando": "2027-01-01T23:16-03:00",
-   "geral": "amarelo",
+   "quando": "2027-01-02T04:58-03:00",
+   "geral": "verde",
    "achados": 0
   },
   "federal": {
