@@ -1,10 +1,10 @@
 {
- "quando": "2027-01-02T04:59-03:00",
+ "quando": "2027-01-02T05:10-03:00",
  "geral": "amarelo",
  "achados": 0,
  "erros_dosp": 0,
- "boletim": "BOLETIM_federal_2027-01-02_0459.md",
- "ultimo_motor": "federal",
+ "boletim": "BOLETIM_municipios_2027-01-02_0510.md",
+ "ultimo_motor": "municipios",
  "motores": {
   "autarquias": {
    "quando": "2027-01-02T04:58-03:00",
@@ -32,7 +32,7 @@
    "achados": 0
   },
   "municipios": {
-   "quando": "2027-01-01T20:45-03:00",
+   "quando": "2027-01-02T05:10-03:00",
    "geral": "amarelo",
    "achados": 0
   }
